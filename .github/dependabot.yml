@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    labels: [dependencies]
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 5
+    labels: [dependencies]
+    groups:
+      appkit:
+        patterns: ['@databricks/*']
+  - package-ecosystem: npm
+    directories: [/.github/scripts, /tests/smoke]
+    schedule:
+      interval: monthly
+    labels: [dependencies]
