@@ -9,13 +9,13 @@
 # GitHub Environment no CI) ou do perfil local (`databricks bundle deploy -t dev -p <perfil>`).
 # Assim o mesmo repositório funciona em qualquer workspace sem segredos versionados.
 bundle:
-  name: vibe-app
+  name: vs-e2e-t5-02d8
   databricks_cli_version: '>= 0.250.0'
 
 variables:
   app_slug:
     description: Identificador do app (minúsculas, números e hífen; até 20 caracteres)
-    default: vibe-app
+    default: vs-e2e-t5-02d8
   warehouse_id:
     description: ID do SQL Warehouse usado pelas consultas do app
     default: ''

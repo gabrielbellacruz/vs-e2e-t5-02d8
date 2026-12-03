@@ -2,7 +2,7 @@ import { createBrowserRouter, NavLink, Outlet, RouterProvider } from 'react-rout
 import { Inicio } from './pages/Inicio';
 
 /** Nome exibido no topo do app. O Vibe Studio ajusta este valor ao criar o projeto. */
-export const NOME_DO_APP = 'Meu App';
+export const NOME_DO_APP = 'Painel E2E T5';
 
 const classeLink = ({ isActive }: { isActive: boolean }) =>
   `rounded-md px-3 py-1.5 text-sm font-medium transition-colors ${
