@@ -3,6 +3,6 @@
   "private": true,
   "description": "Smoke test pós-deploy (Playwright). Instalado só no CI; não vai para o app.",
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.66.1"
   }
 }
